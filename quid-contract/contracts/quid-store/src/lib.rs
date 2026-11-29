@@ -716,7 +716,6 @@ impl QuidStoreContract {
         if mission.max_participants > 0 && mission.participants_count >= mission.max_participants {
             mission.status = MissionStatus::Completed;
         }
-       
 
         // Reputation is opt-in: a store with no registry configured pays out
         // exactly as before, so wiring this up is non-breaking.
@@ -976,11 +975,11 @@ impl QuidStoreContract {
         mission.owner.require_auth();
         let previous_status = mission.status;
         mission.status = new_status;
-       
 
         MissionStatusChangeEvent {
             mission_id,
-            actor: mission.owner,
+            actor: mission.owner.clone(),
+
             previous_status: Self::mission_status_symbol(&env, previous_status),
             new_status: Self::mission_status_symbol(&env, new_status),
         }

@@ -63,6 +63,8 @@ fn test_mission_and_submission_transitions_publish_complete_events() {
     let (env, contract_id, owner, token_address) = setup_test_env();
     let client = QuidStoreContractClient::new(&env, &contract_id);
     let treasury = Address::generate(&env);
+    let admin = Address::generate(&env);
+    client.initialize(&admin);
     client.set_treasury(&treasury);
 
     let hunter = Address::generate(&env);
