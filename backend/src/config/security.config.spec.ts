@@ -18,13 +18,13 @@ describe('getAllowedOrigins', () => {
     const origins = getAllowedOrigins({
       NODE_ENV: 'production',
       CORS_ALLOWED_ORIGINS:
-        'https://quid.app,  https://staging.quid.app , https://admin.quid.app',
+        'https://Econ-build-Quid.app,  https://staging.Econ-build-Quid.app , https://admin.Econ-build-Quid.app',
     });
 
     expect(origins).toEqual([
-      'https://quid.app',
-      'https://staging.quid.app',
-      'https://admin.quid.app',
+      'https://Econ-build-Quid.app',
+      'https://staging.Econ-build-Quid.app',
+      'https://admin.Econ-build-Quid.app',
     ]);
   });
 
@@ -59,7 +59,7 @@ describe('getAllowedOrigins', () => {
     expect(() =>
       getAllowedOrigins({
         NODE_ENV: 'production',
-        CORS_ALLOWED_ORIGINS: 'https://quid.app/',
+        CORS_ALLOWED_ORIGINS: 'https://Econ-build-Quid.app/',
       }),
     ).toThrow(SecurityConfigError);
   });
@@ -68,7 +68,7 @@ describe('getAllowedOrigins', () => {
     expect(() =>
       getAllowedOrigins({
         NODE_ENV: 'production',
-        CORS_ALLOWED_ORIGINS: 'http://quid.app',
+        CORS_ALLOWED_ORIGINS: 'http://Econ-build-Quid.app',
       }),
     ).toThrow(/https/);
   });

@@ -16,7 +16,7 @@ This document specifies layout, content, states, and components across **desktop
 
 ## 2. Theme & Foundations
 
-- **Theme:** Dark Quid theme
+- **Theme:** Dark Econ-build-Quid theme
 - **Primary action color:** Purple (buttons, active tab underline, links)
 - **Typography:** Clean sans-serif hierarchy
   - H1 (page title): Bold, largest scale — "Quests"
@@ -30,7 +30,7 @@ This document specifies layout, content, states, and components across **desktop
 ## 3. Chrome (persistent across all states)
 
 ### 3.1 Left Sidebar
-- Quid logo + "Creators" label (workspace context)
+- Econ-build-Quid logo + "Creators" label (workspace context)
 - Primary nav:
   - Dashboard
   - **Quests** (active — highlighted state, purple indicator)

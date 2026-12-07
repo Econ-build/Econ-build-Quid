@@ -9,7 +9,7 @@ pub use types::{Badge, BadgeKind, BadgeSpec, Collection};
 
 use types::DataKey;
 
-/// ~60 days of ledgers, matching the other Quid contracts.
+/// ~60 days of ledgers, matching the other Econ-build-Quid contracts.
 const BADGE_TTL_LEDGERS: u32 = 5_184_000;
 
 /// A base32 CIDv1 is 59 chars; this leaves headroom without allowing

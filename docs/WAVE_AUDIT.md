@@ -174,7 +174,7 @@ Backend `.env.example` covers every variable the backend code reads.
 
 Nothing existing was removed. No routes, identifiers or Prisma schema changed.
 
-- **Positioning.** Landing hero, metadata and section copy now position Quid as "The On-Chain Verified QA & UX Testing Platform for Stellar & Soroban Builders". The brutalist dark and light theme tokens are unchanged.
+- **Positioning.** Landing hero, metadata and section copy now position Econ-build-Quid as "The On-Chain Verified QA & UX Testing Platform for Stellar & Soroban Builders". The brutalist dark and light theme tokens are unchanged.
 - **Terminology.** UI strings now say Mission, Creator and Hunter, across the landing page, dashboards, the wizard, error messages (`lib/errorMap.ts`) and legal pages.
 - **Placeholders.** `lib/upcoming-features.ts` plus `components/ui/coming-soon.tsx` provide Coming Soon slots for **On-Chain Proof-of-Test** (creator sidebar, `SubmissionCard`), **Disputes** (both sidebars) and **SEP-24 Cashout** (hunter sidebar, `/hunter/wallet`), plus a landing `RoadmapSection`. To ship a feature, set its `status` to `"live"` and replace the placeholder at each listed `insertionPoints` path.
 - **Extension points.** `quid-store` now has `fees.rs`, `stream.rs`, `guardian.rs` and `upgrade.rs` (doc-only modules). The backend has `verification/` and `webhooks/` modules, already registered. The frontend has `lib/soroban/README.md`.

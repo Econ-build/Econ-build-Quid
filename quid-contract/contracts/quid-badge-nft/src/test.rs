@@ -17,7 +17,7 @@ fn setup() -> (Env, QuidBadgeNftContractClient<'static>, Address) {
 
     client.initialize(
         &admin,
-        &String::from_str(&env, "Quid Badges"),
+        &String::from_str(&env, "Econ-build-Quid Badges"),
         &String::from_str(&env, "QBADGE"),
         &String::from_str(&env, "ipfs://"),
     );
@@ -43,7 +43,7 @@ fn test_initialize_sets_admin_and_collection() {
     let (env, client, admin) = setup();
 
     assert_eq!(client.get_admin(), admin);
-    assert_eq!(client.name(), String::from_str(&env, "Quid Badges"));
+    assert_eq!(client.name(), String::from_str(&env, "Econ-build-Quid Badges"));
     assert_eq!(client.symbol(), String::from_str(&env, "QBADGE"));
     assert_eq!(client.base_uri(), String::from_str(&env, "ipfs://"));
     assert_eq!(client.total_minted(), 0);
@@ -76,7 +76,7 @@ fn test_initialize_rejects_empty_symbol() {
     assert_eq!(
         client.try_initialize(
             &Address::generate(&env),
-            &String::from_str(&env, "Quid Badges"),
+            &String::from_str(&env, "Econ-build-Quid Badges"),
             &String::from_str(&env, ""),
             &String::from_str(&env, "ipfs://"),
         ),
@@ -242,7 +242,7 @@ fn test_mint_requires_minter_authorization() {
     env.mock_all_auths();
     client.initialize(
         &admin,
-        &String::from_str(&env, "Quid Badges"),
+        &String::from_str(&env, "Econ-build-Quid Badges"),
         &String::from_str(&env, "QBADGE"),
         &String::from_str(&env, "ipfs://"),
     );

@@ -1,6 +1,6 @@
 # E2E Happy Path: Founder → Hunter → Payout
 
-> Issue #343 – Manual + scripted checklist proving the full Quid flow on Stellar testnet.
+> Issue #343 – Manual + scripted checklist proving the full Econ-build-Quid flow on Stellar testnet.
 
 ---
 

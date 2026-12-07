@@ -45,7 +45,7 @@ export function getAllowedOrigins(
   if (!raw || !raw.trim()) {
     if (production) {
       throw new SecurityConfigError(
-        'CORS_ALLOWED_ORIGINS must be set in production, e.g. https://quid.app',
+        'CORS_ALLOWED_ORIGINS must be set in production, e.g. https://Econ-build-Quid.app',
       );
     }
     return ['http://localhost:3000'];

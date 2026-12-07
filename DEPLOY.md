@@ -1,9 +1,9 @@
-# Deploying Quid to Vercel (monorepo)
+# Deploying Econ-build-Quid to Vercel (monorepo)
 
 Repo layout:
 
 ```
-Quid/
+Econ-build-Quid/
 ├── vercel.json       ← routes + services (required)
 ├── frontend/         ← Next.js 16
 └── backend/          ← NestJS 11 + Prisma + PostgreSQL
@@ -124,7 +124,7 @@ Requires Vercel CLI **≥ 48.4.0**:
 
 ```bash
 npm i -g vercel
-cd Quid
+cd Econ-build-Quid
 vercel dev
 ```
 
@@ -153,4 +153,4 @@ Scheduled tasks in NestJS may not run reliably on serverless. Prefer Vercel Cron
 
 ## Why not deploy backend elsewhere?
 
-NestJS + PostgreSQL + Prisma works on Vercel Services, but long-running jobs and heavy DB pooling are easier on Railway/Render. For Quid MVP, Vercel Services keeps one domain and simpler routing.
+NestJS + PostgreSQL + Prisma works on Vercel Services, but long-running jobs and heavy DB pooling are easier on Railway/Render. For Econ-build-Quid MVP, Vercel Services keeps one domain and simpler routing.

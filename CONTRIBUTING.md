@@ -1,10 +1,10 @@
-# Contributing to Quid
+# Contributing to Econ-build-Quid
 
-Thanks for helping build Quid, the on-chain verified QA and UX testing platform for Stellar and Soroban builders.
+Thanks for helping build Econ-build-Quid, the on-chain verified QA and UX testing platform for Stellar and Soroban builders.
 
-## Why Quid
+## Why Econ-build-Quid
 
-Builders launch dApps into quiet Discords, and real users rarely spend 20 minutes testing edge cases. Quid turns testing into an escrowed transaction. **Creators** lock rewards in a **Mission**, **Hunters** test the dApp and submit a report, and the payout happens on-chain when the creator approves it.
+Builders launch dApps into quiet Discords, and real users rarely spend 20 minutes testing edge cases. Econ-build-Quid turns testing into an escrowed transaction. **Creators** lock rewards in a **Mission**, **Hunters** test the dApp and submit a report, and the payout happens on-chain when the creator approves it.
 
 ## Terminology
 
@@ -62,8 +62,8 @@ These folders exist so parallel PRs don't edit the same files:
 ## Local setup
 
 ```bash
-git clone https://github.com/Quid-proquo/Quid.git
-cd Quid
+git clone https://github.com/Quid-proquo/Econ-build-Quid.git
+cd Econ-build-Quid
 ```
 
 ### Contracts
